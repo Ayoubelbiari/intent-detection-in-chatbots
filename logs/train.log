@@ -1,0 +1,65 @@
+Mon, 20 Nov 2023 22:15:28 INFO     Cross validation of mlp with camembert-base llm
+Mon, 20 Nov 2023 22:16:00 INFO     1-fold: validation loss:  0.5605, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9314, validation w_f1:  0.8833
+Mon, 20 Nov 2023 22:16:35 INFO     2-fold: validation loss:  0.7800, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9706, validation w_f1:  0.9115
+Mon, 20 Nov 2023 22:18:30 INFO     3-fold: validation loss:  0.0008, validation accuracy:  1.0000, validation luggage_precision:  1.0000, validation w_precision:  1.0000, validation w_f1:  1.0000
+Mon, 20 Nov 2023 22:19:12 INFO     4-fold: validation loss:  0.6099, validation accuracy:  0.8000, validation luggage_precision:  0.6667, validation w_precision:  0.8111, validation w_f1:  0.8357
+Mon, 20 Nov 2023 22:19:53 INFO     5-fold: validation loss:  0.1101, validation accuracy:  0.9474, validation luggage_precision:  1.0000, validation w_precision:  0.9600, validation w_f1:  0.9478
+Mon, 20 Nov 2023 22:19:53 INFO     The average validation metrics - loss:  0.4123, accuracy:  0.8961, luggage_precision:  0.9333, w_precision:  0.9346, w_f1:  0.9157
+Mon, 20 Nov 2023 22:19:53 INFO     Cross validation of mlp with flaubert/flaubert_base_cased llm
+Mon, 20 Nov 2023 22:20:12 INFO     1-fold: validation loss:  2.1590, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.7924, validation w_f1:  0.1337
+Mon, 20 Nov 2023 22:20:38 INFO     2-fold: validation loss:  2.5068, validation accuracy:  0.1333, validation luggage_precision:  0.1333, validation w_precision:  0.8201, validation w_f1:  0.0896
+Mon, 20 Nov 2023 22:20:56 INFO     3-fold: validation loss:  3.0040, validation accuracy:  0.0000, validation luggage_precision:  0.0000, validation w_precision:  1.0000, validation w_f1:  0.0000
+Mon, 20 Nov 2023 22:21:25 INFO     4-fold: validation loss:  4.6096, validation accuracy:  0.0000, validation luggage_precision:  1.0000, validation w_precision:  1.0000, validation w_f1:  0.0000
+Mon, 20 Nov 2023 22:21:48 INFO     5-fold: validation loss:  3.2253, validation accuracy:  0.0526, validation luggage_precision:  0.0526, validation w_precision:  0.9100, validation w_f1:  0.0182
+Mon, 20 Nov 2023 22:21:48 INFO     The average validation metrics - loss:  3.1009, accuracy:  0.1039, luggage_precision:  0.4372, w_precision:  0.9045, w_f1:  0.0483
+Mon, 20 Nov 2023 22:21:48 INFO     Cross validation of mlp with camembert/camembert-base-ccnet llm
+Mon, 20 Nov 2023 22:22:21 INFO     1-fold: validation loss:  0.5054, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9706, validation w_f1:  0.9069
+Mon, 20 Nov 2023 22:22:51 INFO     2-fold: validation loss:  1.0105, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9706, validation w_f1:  0.9115
+Mon, 20 Nov 2023 22:24:05 INFO     3-fold: validation loss:  0.1626, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9500, validation w_f1:  0.8889
+Mon, 20 Nov 2023 22:24:46 INFO     4-fold: validation loss:  0.5504, validation accuracy:  0.8667, validation luggage_precision:  1.0000, validation w_precision:  0.9056, validation w_f1:  0.8176
+Mon, 20 Nov 2023 22:25:19 INFO     5-fold: validation loss:  0.5040, validation accuracy:  0.8947, validation luggage_precision:  1.0000, validation w_precision:  0.9267, validation w_f1:  0.8828
+Mon, 20 Nov 2023 22:25:19 INFO     The average validation metrics - loss:  0.5466, accuracy:  0.8723, luggage_precision:  1.0000, w_precision:  0.9447, w_f1:  0.8815
+Mon, 20 Nov 2023 22:25:19 INFO     Cross validation of xgb with camembert-base llm
+Mon, 20 Nov 2023 22:25:28 INFO     1-fold: validation loss:  1.3227, validation accuracy:  0.6000, validation luggage_precision:  1.0000, validation w_precision:  0.6912, validation w_f1:  0.6958
+Mon, 20 Nov 2023 22:25:38 INFO     2-fold: validation loss:  1.3561, validation accuracy:  0.5333, validation luggage_precision:  1.0000, validation w_precision:  0.7745, validation w_f1:  0.5647
+Mon, 20 Nov 2023 22:25:46 INFO     3-fold: validation loss:  1.7895, validation accuracy:  0.4000, validation luggage_precision:  1.0000, validation w_precision:  0.6000, validation w_f1:  0.5267
+Mon, 20 Nov 2023 22:25:53 INFO     4-fold: validation loss:  1.9921, validation accuracy:  0.2667, validation luggage_precision:  0.4000, validation w_precision:  0.6349, validation w_f1:  0.4274
+Mon, 20 Nov 2023 22:26:03 INFO     5-fold: validation loss:  1.0679, validation accuracy:  0.6316, validation luggage_precision:  1.0000, validation w_precision:  0.7000, validation w_f1:  0.5583
+Mon, 20 Nov 2023 22:26:04 INFO     The average validation metrics - loss:  1.5056, accuracy:  0.4863, luggage_precision:  0.8800, w_precision:  0.6801, w_f1:  0.5546
+Mon, 20 Nov 2023 22:26:04 INFO     Cross validation of xgb with flaubert/flaubert_base_cased llm
+Mon, 20 Nov 2023 22:26:11 INFO     1-fold: validation loss:  2.1176, validation accuracy:  0.2000, validation luggage_precision:  0.0000, validation w_precision:  0.3186, validation w_f1:  0.5664
+Mon, 20 Nov 2023 22:26:17 INFO     2-fold: validation loss:  2.0823, validation accuracy:  0.1333, validation luggage_precision:  0.5000, validation w_precision:  0.4902, validation w_f1:  0.5345
+Mon, 20 Nov 2023 22:26:22 INFO     3-fold: validation loss:  2.2122, validation accuracy:  0.0667, validation luggage_precision:  0.0000, validation w_precision:  0.6815, validation w_f1:  0.2242
+Mon, 20 Nov 2023 22:26:27 INFO     4-fold: validation loss:  2.2393, validation accuracy:  0.0000, validation luggage_precision:  1.0000, validation w_precision:  0.6667, validation w_f1:  0.3333
+Mon, 20 Nov 2023 22:26:33 INFO     5-fold: validation loss:  2.1314, validation accuracy:  0.2105, validation luggage_precision:  1.0000, validation w_precision:  0.3750, validation w_f1:  0.6267
+Mon, 20 Nov 2023 22:26:33 INFO     The average validation metrics - loss:  2.1565, accuracy:  0.1221, luggage_precision:  0.5000, w_precision:  0.5064, w_f1:  0.4570
+Mon, 20 Nov 2023 22:26:33 INFO     Cross validation of xgb with camembert/camembert-base-ccnet llm
+Mon, 20 Nov 2023 22:26:42 INFO     1-fold: validation loss:  1.8456, validation accuracy:  0.4667, validation luggage_precision:  1.0000, validation w_precision:  0.7549, validation w_f1:  0.5975
+Mon, 20 Nov 2023 22:26:53 INFO     2-fold: validation loss:  1.6131, validation accuracy:  0.4000, validation luggage_precision:  0.0000, validation w_precision:  0.5706, validation w_f1:  0.5686
+Mon, 20 Nov 2023 22:26:59 INFO     3-fold: validation loss:  2.1768, validation accuracy:  0.1333, validation luggage_precision:  0.0000, validation w_precision:  0.7048, validation w_f1:  0.2593
+Mon, 20 Nov 2023 22:27:07 INFO     4-fold: validation loss:  1.9792, validation accuracy:  0.2667, validation luggage_precision:  1.0000, validation w_precision:  0.5556, validation w_f1:  0.6037
+Mon, 20 Nov 2023 22:27:14 INFO     5-fold: validation loss:  2.1055, validation accuracy:  0.2105, validation luggage_precision:  0.0000, validation w_precision:  0.3700, validation w_f1:  0.5569
+Mon, 20 Nov 2023 22:27:14 INFO     The average validation metrics - loss:  1.9441, accuracy:  0.2954, luggage_precision:  0.4000, w_precision:  0.5912, w_f1:  0.5172
+Mon, 20 Nov 2023 22:27:14 INFO     Cross validation of tfidf with 10 max_features
+Mon, 20 Nov 2023 22:27:15 INFO     1-fold: validation loss:  1.9300, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.7241, validation w_f1:  0.2815
+Mon, 20 Nov 2023 22:27:15 INFO     2-fold: validation loss:  1.8269, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.8382, validation w_f1:  0.5392
+Mon, 20 Nov 2023 22:27:16 INFO     3-fold: validation loss:  2.1698, validation accuracy:  0.1333, validation luggage_precision:  0.0000, validation w_precision:  0.6889, validation w_f1:  0.1667
+Mon, 20 Nov 2023 22:27:16 INFO     4-fold: validation loss:  2.1972, validation accuracy:  0.0000, validation luggage_precision:  1.0000, validation w_precision:  0.4444, validation w_f1:  0.5556
+Mon, 20 Nov 2023 22:27:17 INFO     5-fold: validation loss:  1.7872, validation accuracy:  0.4737, validation luggage_precision:  1.0000, validation w_precision:  0.6477, validation w_f1:  0.5090
+Mon, 20 Nov 2023 22:27:17 INFO     The average validation metrics - loss:  1.9822, accuracy:  0.2547, luggage_precision:  0.8000, w_precision:  0.6687, w_f1:  0.4104
+Mon, 20 Nov 2023 22:27:17 INFO     Cross validation of tfidf with 100 max_features
+Mon, 20 Nov 2023 22:27:17 INFO     1-fold: validation loss:  1.8175, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.6275, validation w_f1:  0.5490
+Mon, 20 Nov 2023 22:27:18 INFO     2-fold: validation loss:  1.5323, validation accuracy:  0.5333, validation luggage_precision:  1.0000, validation w_precision:  0.8333, validation w_f1:  0.7129
+Mon, 20 Nov 2023 22:27:19 INFO     3-fold: validation loss:  2.0754, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.5222, validation w_f1:  0.4876
+Mon, 20 Nov 2023 22:27:20 INFO     4-fold: validation loss:  2.1244, validation accuracy:  0.2667, validation luggage_precision:  0.0000, validation w_precision:  0.2579, validation w_f1:  0.7361
+Mon, 20 Nov 2023 22:27:20 INFO     5-fold: validation loss:  1.8138, validation accuracy:  0.3684, validation luggage_precision:  0.5000, validation w_precision:  0.5917, validation w_f1:  0.5050
+Mon, 20 Nov 2023 22:27:20 INFO     The average validation metrics - loss:  1.8727, accuracy:  0.3670, luggage_precision:  0.7000, w_precision:  0.5665, w_f1:  0.5981
+Mon, 20 Nov 2023 22:27:20 INFO     Cross validation of tfidf with 1000 max_features
+Mon, 20 Nov 2023 22:27:22 INFO     1-fold: validation loss:  2.0000, validation accuracy:  0.2667, validation luggage_precision:  1.0000, validation w_precision:  0.6814, validation w_f1:  0.2908
+Mon, 20 Nov 2023 22:27:23 INFO     2-fold: validation loss:  1.6803, validation accuracy:  0.4667, validation luggage_precision:  1.0000, validation w_precision:  0.7059, validation w_f1:  0.5451
+Mon, 20 Nov 2023 22:27:25 INFO     3-fold: validation loss:  1.9893, validation accuracy:  0.3333, validation luggage_precision:  1.0000, validation w_precision:  0.3714, validation w_f1:  0.5869
+Mon, 20 Nov 2023 22:27:26 INFO     4-fold: validation loss:  2.1414, validation accuracy:  0.2000, validation luggage_precision:  0.5000, validation w_precision:  0.5833, validation w_f1:  0.5370
+Mon, 20 Nov 2023 22:27:27 INFO     5-fold: validation loss:  1.7330, validation accuracy:  0.5263, validation luggage_precision:  0.5000, validation w_precision:  0.6894, validation w_f1:  0.6367
+Mon, 20 Nov 2023 22:27:27 INFO     The average validation metrics - loss:  1.9088, accuracy:  0.3586, luggage_precision:  0.8000, w_precision:  0.6063, w_f1:  0.5193
+Mon, 20 Nov 2023 22:27:30 INFO     The best model is camembert-base with mlp classifier
+Mon, 20 Nov 2023 22:27:30 INFO     test loss: 0.5918, test accuracy: 0.9091, test luggage_precision: 1.0000, test w_precision: 0.9444, test w_f1: 0.9162

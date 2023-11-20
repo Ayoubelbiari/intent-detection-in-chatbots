@@ -1,0 +1,80 @@
+text,label
+"Si j'étais japonais, comment dirais-je que je suis touriste",translate
+Comment dire «hôtel» en finnois,translate
+"J'ai besoin que vous traduisiez la phrase, «nous y serons bientôt» en portugais",translate
+Veuillez me dire comment demander un taxi en français,translate
+Comment dire bonjour en anglais,translate
+traduire prix élevé en arabe,translate
+je voudrais dire agence de voyage en espagnol ,translate
+aidez moi à traduire quelques pharses en une autre langue ,translate
+Y a-t-il une alerte de voyage pour la Russie,travel_alert
+Est-il sûr de se rendre en Islande,travel_alert
+Parlez-moi des alertes de voyage émises pour l'Allemagne,travel_alert
+est ce qu'il y a des avertissements concernant mon vol ,travel_alert
+mon pays destination a-t-il des alertes,travel_alert
+est ce que mon voyage est toujours sans dangers,travel_alert
+Y a-t-il des risques sérieux liés à mon séjour en Ukraine,travel_alert
+Veuillez me présenter les risques de voyage vers le canada s'il y en a ,travel_alert
+Quand mon vol décollera-t-il,flight_status
+Quand mon vol atterrira-t-il,flight_status
+quelle est la porte d'embarquement pour mon vol AF847,flight_status
+Quand vais-je arriver à destination,flight_status
+est ce qu'il y a des nouvelles concernant mon voyage,flight_status
+est ce que mon est retardé ,flight_status
+à quelle heure arriverons-nous en Italie,flight_status
+à quelle heure dois-je être à l'aeroport pour le check-in,flight_status
+Je pense que mes bagages ont été perdus,lost_luggage
+"Mes bagages sont manquants, j'étais sur le vol Frontier AB123 depuis Seattle",lost_luggage
+"Aide, j'ai perdu mes bagages",lost_luggage
+Savez-vous qui je devrais contacter car mes valises ne sont pas arrivées,lost_luggage
+À qui dois-je me plaindre que mes bagages n'arrivent pas à l'aéroport,lost_luggage
+mon sac à dos et ma valise sont perdus,lost_luggage
+je n'arrive pas à trouver mes sacs,lost_luggage
+mon bagage est disparu,lost_luggage
+Quels sont les bons restaurants à Chicago,travel_suggestion
+où devrais-je passer mon temps libre,travel_suggestion
+Que puis-je faire à Nashville,travel_suggestion
+Donnez-moi une liste de choses à faire à Orlando,travel_suggestion
+Où est la meilleure cave du sud de la France,travel_suggestion
+Y a-t-il des activités touristiques amusantes en Australie,travel_suggestion
+pourriez-vous me proposer une destination à découvrir ,travel_suggestion
+y a-t-il des activités intéressantes à faire hors d’Europe ? ,travel_suggestion
+Qu'est-ce que je suis autorisé à prendre en cabine avec American Airlines,carry_on
+Y a-t-il une limite de poids pour mon bagage à main,carry_on
+Combien de bagages à main puis-je prendre pendant un vol avec United pour Lax,carry_on
+Quelles sont les règles concernant les bagages à main pour les vols Virgin Airlines,carry_on
+Y a-t-il une limite de poids de bagage cabine,carry_on
+Dois-je payer pour mes bagages à main,carry_on
+quel est le poids minimum des bagages enregistrés ?,carry_on
+Dois-je payer des frais supplémentaires pour mes bagages enregistrés ,carry_on
+Quels hôtels ont des critiques décentes à Bangor,book_hotel
+Veuillez me trouver une chambre d'hôtel pour 4 personnes du lundi au mercredi à Lakewood,book_hotel
+"Trouvez un hôtel Columbus, Ohio avec de bonnes critiques",book_hotel
+"S'il vous plaît, aidez-moi à réserver un endroit où séjourner à Pittsburgh du lundi au vendredi",book_hotel
+J'ai besoin d'une chambre d'hôtel assez grande pour 4 personnes du lundi au mercredi à Lakewood,book_hotel
+je veux réserver un lieu pour dormir avant de prendre l'avion ,book_hotel
+je souhaite prendre une chambre double à ibis ,book_hotel
+trouvez moi un hotel trois étoiles près de l'aéroport,book_hotel
+Je recherche un vol aller-retour de AAF à DIA du 23 février au 28 février,book_flight
+Pourriez-vous faire une réservation de vol avec Air Emirates d'Orlando à Londres,book_flight
+J'ai besoin de réserver un vol aller-retour de Dallas à Los Angeles du 2 au 10 mars,book_flight
+Je voudrais savoir quels vols sont disponibles sur El Paso à Dallas le 10 juin pour moins de 300 $,book_flight
+trouvez moi un vol vers la france ,book_flight
+je voudrais réserver un vol allez simple vers l'Australie le plus tôt possible ,book_flight
+aidez moi à chercher un avion vers le brésil pour le lundi prochain,book_flight
+auriez-vous des billets d'avion à demi-prix pour les étudiants,book_flight
+Combien de planètes avons-nous découvert,out_of_scope
+Combien de côtés dans un hexagone,out_of_scope
+Combien de temps dure l'hiver,out_of_scope
+qui est l'entraîneur des Chicago Bulls,out_of_scope
+Combien d'Oscars ont gagné les films Star Wars,out_of_scope
+Veuillez trouver la capitale du Pakistan ,out_of_scope
+qui est le personnage le plus effrayant de Start Trek,out_of_scope
+Quelle est la durée de vie de la batterie moyenne d'un téléphone Android,out_of_scope
+Quand Camus est-il mort,out_of_scope
+Quand Nintendo a-t-il été créé,out_of_scope
+Quel personnage Marvel est apparu dans le plus de films,out_of_scope
+Quels sont les avantages de terminer le lycée,out_of_scope
+Pouvez-vous me dire à quelle vitesse moyenne l'avion vers la Californie va,out_of_scope
+Est-il possible de louer une voiture à la Laguardia du mardi au vendredi,out_of_scope
+Que vaut un dollar au Mexique,out_of_scope
