@@ -26,7 +26,7 @@ You may want to run our experiments, which will use the augmented dataset in [`d
 ```bash
 python main.py --grid_search True
 ```
-The test set is composed of 20 sample drawn from the provided data set. For each class, we selected 2 samples to be in the test set, except for the `out_of_scope` where we have 6 samples. The augmented train set contains 10 samples per class, except for `out_of_scope` class, where we have 15.
+The test set is composed of 20 sample drawn from the provided data set. For each class, we selected 2 samples to be in the test set, except for the `out_of_scope` where we have 6 samples. The augmented train set contains 8 samples per class, except for `out_of_scope` class, where we have 15.
 
 The source code can be found in [`src`](./src). Here is its content :
 
